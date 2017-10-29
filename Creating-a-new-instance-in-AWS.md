@@ -11,3 +11,12 @@ I removed the two instances from the bicycle-touring-companion OpWorks Stack and
 (https://imgur.com/KvuP1Ec)
 
 I executed the Setup command on the Stack.
+
+
+Modifications that must be executed on a fresh instance:
+
+1. Install updated version of node to Program Files directory on VM (NOT x86 Program Files)
+2. Remove references to old version of node from path/Program Files directory
+
+New files can NOT be installed through web browser on the default Administrator account. New admin accounts were created to facilitate the downloading of new programs. Refer to Drive documentation/John for more info.
+
