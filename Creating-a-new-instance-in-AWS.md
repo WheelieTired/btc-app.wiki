@@ -1,3 +1,5 @@
+## Creating an AWS instance
+
 This is the current EC2 instances. These are not currently using the elastic IP addresses defined in the Resources tab of the OpsWorks Stack for production, but I think eventually we will want to define those.
 (https://imgur.com/xlW6JtO)
 
@@ -12,6 +14,8 @@ I removed the two instances from the bicycle-touring-companion OpWorks Stack and
 
 I executed the Setup command on the Stack.
 
+
+## Changes to be made to new instance
 
 Modifications that must be executed on a fresh instance:
 
